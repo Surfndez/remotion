@@ -29,7 +29,7 @@
 		"@types/node": "^16.7.5",
 		"@types/webpack-env": "^1.16.0",
 		"eslint": "^7.25.0",
-		"jest": "^26.6.3",
+		"jest": "^30.4.2",
 		"prettier": "^2.0.5",
 		"prettier-plugin-organize-imports": "^1.1.1",
 		"rimraf": "^3.0.2",
