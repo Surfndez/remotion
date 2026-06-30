@@ -17,7 +17,7 @@
 		"url": "https://github.com/remotion-dev/remotion"
 	},
 	"dependencies": {
-		"remotion": "^2.3.3"
+		"remotion": "^4.0.484"
 	},
 	"peerDependencies": {
 		"@react-three/fiber": ">=6.0.14",
